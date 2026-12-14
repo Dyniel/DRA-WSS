@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawss"
+version = "1.0.0"
+description = "DRA-WSS: Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Daniel Cieślak" }
+]
+dependencies = [
+  "numpy==2.4.4",
+  "scipy==1.17.1",
+  "scikit-learn==1.8.0",
+  "scikit-image>=0.24.0",
+  "torch==2.7.1",
+  "matplotlib==3.10.8",
+  "pyvista==0.47.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["drawss*"]

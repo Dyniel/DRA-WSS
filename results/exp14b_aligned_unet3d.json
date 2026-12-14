@@ -1,0 +1,303 @@
+{
+  "raclette_11lobo_aligned": {
+    "UNet3D_C1_standalone": {
+      "pooled_mae": 0.72,
+      "pooled_r2": 0.7672,
+      "spearman_rho": 0.7865,
+      "q25_dice": 0.709,
+      "q25_auroc": 0.8908,
+      "global_mae": 0.4347
+    },
+    "UNet3D_C1": {
+      "pooled_mae": 0.6404,
+      "pooled_r2": 0.813,
+      "spearman_rho": 0.7865,
+      "q25_dice": 0.709,
+      "q25_auroc": 0.8908
+    },
+    "UNet3D_C4": {
+      "pooled_mae": 0.5631,
+      "pooled_r2": 0.8493,
+      "spearman_rho": 0.8109,
+      "q25_dice": 0.7337,
+      "q25_auroc": 0.9002
+    },
+    "UNet3D_C5": {
+      "pooled_mae": 0.5529,
+      "pooled_r2": 0.8567,
+      "spearman_rho": 0.8133,
+      "q25_dice": 0.7386,
+      "q25_auroc": 0.9027
+    },
+    "UNet3D_GeomOnly": {
+      "pooled_mae": 1.1975,
+      "pooled_r2": 0.2728,
+      "spearman_rho": 0.4282,
+      "q25_dice": 0.4716,
+      "q25_auroc": 0.6726
+    }
+  },
+  "paired_33bg_ci": {
+    "3D_C5_minus_FD_Sphys": {
+      "mae": {
+        "diff": -0.2193,
+        "ci95": [
+          -0.2371,
+          -0.202
+        ],
+        "significant": true
+      },
+      "spearman_rho": {
+        "diff": 0.0777,
+        "ci95": [
+          0.0672,
+          0.0879
+        ],
+        "significant": true
+      },
+      "q25_dice": {
+        "diff": 0.0712,
+        "ci95": [
+          0.0556,
+          0.0888
+        ],
+        "significant": true
+      },
+      "q25_auroc": {
+        "diff": 0.036,
+        "ci95": [
+          0.0298,
+          0.0437
+        ],
+        "significant": true
+      }
+    },
+    "3D_C5_minus_GeomOnly": {
+      "mae": {
+        "diff": -0.6567,
+        "ci95": [
+          -0.7273,
+          -0.5829
+        ],
+        "significant": true
+      },
+      "spearman_rho": {
+        "diff": 0.3851,
+        "ci95": [
+          0.3553,
+          0.4137
+        ],
+        "significant": true
+      },
+      "q25_dice": {
+        "diff": 0.267,
+        "ci95": [
+          0.2464,
+          0.2859
+        ],
+        "significant": true
+      },
+      "q25_auroc": {
+        "diff": 0.2301,
+        "ci95": [
+          0.2123,
+          0.2473
+        ],
+        "significant": true
+      }
+    },
+    "3D_C5_minus_C1_posthoc": {
+      "mae": {
+        "diff": -0.0909,
+        "ci95": [
+          -0.1134,
+          -0.0692
+        ],
+        "significant": true
+      },
+      "spearman_rho": {
+        "diff": 0.0267,
+        "ci95": [
+          0.0193,
+          0.0351
+        ],
+        "significant": true
+      },
+      "q25_dice": {
+        "diff": 0.0296,
+        "ci95": [
+          0.0193,
+          0.0417
+        ],
+        "significant": true
+      },
+      "q25_auroc": {
+        "diff": 0.0119,
+        "ci95": [
+          0.0068,
+          0.0173
+        ],
+        "significant": true
+      }
+    },
+    "3D_C5_minus_C4": {
+      "mae": {
+        "diff": -0.0114,
+        "ci95": [
+          -0.0185,
+          -0.0049
+        ],
+        "significant": true
+      },
+      "spearman_rho": {
+        "diff": 0.0024,
+        "ci95": [
+          -0.0037,
+          0.0098
+        ],
+        "significant": false
+      },
+      "q25_dice": {
+        "diff": 0.0049,
+        "ci95": [
+          -0.0044,
+          0.0158
+        ],
+        "significant": false
+      },
+      "q25_auroc": {
+        "diff": 0.0025,
+        "ci95": [
+          -0.0031,
+          0.0094
+        ],
+        "significant": false
+      }
+    }
+  },
+  "vmr_zero_shot": {
+    "clean_inf": {
+      "UNet3D_C1": {
+        "q25_auroc": 0.7877,
+        "spearman_rho": 0.5827
+      },
+      "UNet3D_C4": {
+        "q25_auroc": 0.8006,
+        "spearman_rho": 0.5647
+      },
+      "UNet3D_C5": {
+        "q25_auroc": 0.8369,
+        "spearman_rho": 0.6424
+      },
+      "UNet3D_GeomOnly": {
+        "q25_auroc": 0.5318,
+        "spearman_rho": 0.0374
+      },
+      "const_05h_ns": {
+        "q25_auroc": 0.829,
+        "spearman_rho": 0.6165
+      }
+    },
+    "clean_inf_paired_ci": {
+      "C5_minus_Const05h": {
+        "diff": 0.0079,
+        "ci95": [
+          -0.006,
+          0.0215
+        ],
+        "significant": false
+      },
+      "C5_minus_C1": {
+        "diff": 0.0492,
+        "ci95": [
+          0.0168,
+          0.0866
+        ],
+        "significant": true
+      },
+      "C5_minus_C4": {
+        "diff": 0.0363,
+        "ci95": [
+          0.0265,
+          0.0475
+        ],
+        "significant": true
+      },
+      "C5_minus_GeomOnly": {
+        "diff": 0.3051,
+        "ci95": [
+          0.2474,
+          0.3698
+        ],
+        "significant": true
+      }
+    },
+    "PV_atten_SNR10": {
+      "UNet3D_C1": {
+        "q25_auroc": 0.7729,
+        "spearman_rho": 0.5441
+      },
+      "UNet3D_C4": {
+        "q25_auroc": 0.7891,
+        "spearman_rho": 0.5374
+      },
+      "UNet3D_C5": {
+        "q25_auroc": 0.8257,
+        "spearman_rho": 0.6103
+      },
+      "UNet3D_GeomOnly": {
+        "q25_auroc": 0.5318,
+        "spearman_rho": 0.0374
+      },
+      "const_05h_ns": {
+        "q25_auroc": 0.7775,
+        "spearman_rho": 0.5125
+      }
+    },
+    "PV_atten_SNR10_paired_ci": {
+      "C5_minus_Const05h": {
+        "diff": 0.0483,
+        "ci95": [
+          0.0303,
+          0.0659
+        ],
+        "significant": true
+      },
+      "C5_minus_C1": {
+        "diff": 0.0528,
+        "ci95": [
+          0.0151,
+          0.0964
+        ],
+        "significant": true
+      },
+      "C5_minus_C4": {
+        "diff": 0.0366,
+        "ci95": [
+          0.0279,
+          0.0462
+        ],
+        "significant": true
+      },
+      "C5_minus_GeomOnly": {
+        "diff": 0.2939,
+        "ci95": [
+          0.2383,
+          0.3558
+        ],
+        "significant": true
+      }
+    }
+  },
+  "invivo_controls": {
+    "C5_vs_permuted_velocity": {
+      "rho_mean": 0.6014,
+      "q25_auroc_mean": 0.8036
+    },
+    "C5_vs_GeomOnly": {
+      "rho_mean": -0.2199,
+      "q25_auroc_mean": 0.3819
+    }
+  },
+  "elapsed_s": 2696.1
+}

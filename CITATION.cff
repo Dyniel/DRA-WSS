@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or canonical benchmark outputs, please cite the accompanying manuscript."
+title: "DRA-WSS: Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/Dyniel/DRA-WSS"
+url: "https://github.com/Dyniel/DRA-WSS"
+authors:
+  - family-names: "Cieślak"
+    given-names: "Daniel"
+    affiliation: "Department of Computer Science and Medical Imaging, Warsaw, Poland"
+keywords:
+  - "4D Flow MRI"
+  - "Wall Shear Stress"
+  - "Physics-Guided Learning"
+  - "Conformal Prediction"
+  - "Hemodynamics"
+preferred-citation:
+  type: article
+  title: "Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI"
+  authors:
+    - family-names: "Cieślak"
+      given-names: "Daniel"
+      affiliation: "Department of Computer Science and Medical Imaging, Warsaw, Poland"
+  journal: "Medical Image Analysis"
+  year: 2026

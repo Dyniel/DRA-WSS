@@ -1,0 +1,26 @@
+{
+  "RACLETTE median (VirtualSubject_n071)": {
+    "ref_mean": 2.22,
+    "c5_mae": 0.48,
+    "fd_auc": 0.873,
+    "ns_auc": 0.684,
+    "c5_auc": 0.914,
+    "c5_dice": 0.739
+  },
+  "VMR CoA median (0238_H_AO_COA)": {
+    "ref_mean": 13.47,
+    "c5_mae": 10.03,
+    "fd_auc": 0.689,
+    "ns_auc": 0.848,
+    "c5_auc": 0.825,
+    "c5_dice": 0.614
+  },
+  "VMR CoA worst (0233_H_AO_COA)": {
+    "ref_mean": 11.62,
+    "c5_mae": 8.34,
+    "fd_auc": 0.761,
+    "ns_auc": 0.85,
+    "c5_auc": 0.821,
+    "c5_dice": 0.646
+  }
+}
