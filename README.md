@@ -1,9 +1,9 @@
 # DRA-WSS: Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI
 
-Official reproducibility repository (version **1.0.0**) for the manuscript submitted to *Medical Image Analysis*:
+Reproducibility repository for the manuscript:
 
 > **Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI**
-> Daniel Cieślak
+> Daniel Cieślak and Andrzej Czyżewski
 
 ---
 
@@ -60,7 +60,8 @@ DRA-WSS/
 ├── results/                             # Canonical oblique-aligned JSON outputs (exp12–exp17)
 ├── DATA_AVAILABILITY.md                 # Public dataset sources and redistribution policy
 ├── CITATION.cff                         # Citation metadata
-├── LICENSE.PENDING.md                   # Licensing notice
+├── LICENSE                              # Apache-2.0 (software)
+├── LICENSE-DATA.md                      # CC BY 4.0 (original results and documentation)
 ├── pyproject.toml                       # Package metadata
 └── requirements.txt                     # Pinned dependencies
 ```
@@ -127,4 +128,6 @@ python scripts/reproduce_figures.py
 ## Citation & Licensing
 
 - **Citation:** See [CITATION.cff](CITATION.cff).
-- **Licensing:** See [LICENSE.PENDING.md](LICENSE.PENDING.md). Third-party datasets remain governed by their upstream licenses (see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)).
+- **Software:** [Apache License 2.0](LICENSE).
+- **Original benchmark results and documentation:** [CC BY 4.0](LICENSE-DATA.md). Third-party datasets are not redistributed and retain their upstream terms (see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)).
+- **Archived results:** https://doi.org/10.5281/zenodo.25189873.

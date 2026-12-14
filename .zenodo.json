@@ -1,0 +1,19 @@
+{
+  "title": "DRA-WSS: Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI",
+  "description": "Reproducibility software and canonical benchmark results for DRA-WSS. Software is licensed under Apache-2.0; original benchmark results and documentation are licensed under CC BY 4.0. Third-party raw datasets are not included.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Cieślak, Daniel",
+      "affiliation": "Gdańsk University of Technology, Faculty of Electronics, Telecommunications and Informatics, Gdańsk, Poland"
+    }
+  ],
+  "license": "Apache-2.0",
+  "version": "1.0.2",
+  "keywords": [
+    "4D Flow MRI",
+    "Wall shear stress",
+    "Hemodynamics",
+    "Conformal prediction"
+  ]
+}

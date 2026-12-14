@@ -4,9 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "drawss"
-version = "1.0.0"
+version = "1.0.2"
 description = "DRA-WSS: Distinct Recoverability of Spatial Wall Shear Stress Patterns and Physical Scale in 4D Flow MRI"
 readme = "README.md"
+license = {text = "Apache-2.0"}
 requires-python = ">=3.11"
 authors = [
   { name = "Daniel Cieślak" }
